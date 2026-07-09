@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buku Kenangan Kita 🐉🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@500;600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ambient floating clouds / sparkle background -->
+<div class="sky" id="sky"></div>
+
+<!-- ===================== SAMPUL / COVER ===================== -->
+<section class="page cover active" data-page="0">
+  <div class="tape tape-a"></div>
+  <div class="tape tape-b"></div>
+  <div class="cover-card">
+    <svg class="nailong nailong-cover" viewBox="0 0 200 200"><use href="#nailong-body"/></svg>
+    <p class="eyebrow">buku kenangan spesial untuk</p>
+    <h1 class="cover-title">Sayangku</h1>
+    <p class="cover-sub">dari Nailong &amp; aku, buat kamu yang paling gemes sedunia 🐉💗</p>
+    <button class="btn-open" id="btnOpen">Buka Buku Ini ✨</button>
+    <p class="cover-hint">(pelan-pelan bukanya, banyak kejutan di dalam)</p>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 1 : SAPAAN ===================== -->
+<section class="page" data-page="1">
+  <div class="paper">
+    <svg class="nailong corner-peek" viewBox="0 0 200 200"><use href="#nailong-wave"/></svg>
+    <p class="eyebrow">halaman 1 — sapaan kecil</p>
+    <h2 class="handwritten">Haiii, met ulang tahun ya! 🎉</h2>
+    <p class="body-text">
+      Nailong nitip pesan nih: hari ini spesial banget karena ada kamu yang lahir ke dunia.
+      Makasih udah jadi orang yang paling sabar, paling lucu, dan paling bikin hari-hariku
+      lebih hangat. Semoga di umur baru ini kamu makin gemesin (kalau bisa), makin sehat,
+      dan rejekinya lancar terus kayak Nailong lari ngejar boba.
+    </p>
+    <p class="signature">— dari aku, yang sayang kamu sepenuh hati 🍡</p>
+    <div class="sticker sticky-note">selamat ulang tahun sayang! 💌</div>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 2 : GALERI FOTO ===================== -->
+<section class="page" data-page="2">
+  <div class="paper paper-wide">
+    <svg class="nailong corner-peek" viewBox="0 0 200 200"><use href="#nailong-camera"/></svg>
+    <p class="eyebrow">halaman 2 — jepretan kenangan</p>
+    <h2 class="handwritten">Momen-momen kita 📸</h2>
+    <div class="gallery" id="gallery">
+      <figure class="polaroid rot-1"><img data-src="assets/photos/foto1.jpg" alt="kenangan 1"><figcaption>waktu itu... 🥹</figcaption></figure>
+      <figure class="polaroid rot-2"><img data-src="assets/photos/foto2.jpg" alt="kenangan 2"><figcaption>ketawa mulu berdua</figcaption></figure>
+      <figure class="polaroid rot-3"><img data-src="assets/photos/foto3.jpg" alt="kenangan 3"><figcaption>date favorit</figcaption></figure>
+      <figure class="polaroid rot-4"><img data-src="assets/photos/foto4.jpg" alt="kenangan 4"><figcaption>gemesnya kebangetan</figcaption></figure>
+      <figure class="polaroid rot-5"><img data-src="assets/photos/foto5.jpg" alt="kenangan 5"><figcaption>random tapi berkesan</figcaption></figure>
+      <figure class="polaroid rot-6"><img data-src="assets/photos/foto6.jpg" alt="kenangan 6"><figcaption>favorit sepanjang masa</figcaption></figure>
+    </div>
+    <p class="hint-text">*ganti file di folder assets/photos/ pakai fotomu berdua ya~</p>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 3 : VIDEO ===================== -->
+<section class="page" data-page="3">
+  <div class="paper">
+    <svg class="nailong corner-peek" viewBox="0 0 200 200"><use href="#nailong-popcorn"/></svg>
+    <p class="eyebrow">halaman 3 — video kenangan</p>
+    <h2 class="handwritten">Nonton bareng yuk 🎬</h2>
+    <div class="video-frame">
+      <video id="mainVideo" controls poster="" preload="metadata">
+        <source src="assets/video/kenangan.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+      </video>
+      <div class="video-fallback" id="videoFallback">
+        <span class="fallback-icon">🎞️</span>
+        <p>taruh video kalian di<br><code>assets/video/kenangan.mp4</code></p>
+      </div>
+    </div>
+    <p class="hint-text">video ucapan / compilation kalian bisa ditaruh di sini</p>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 4 : PLAYLIST ===================== -->
+<section class="page" data-page="4">
+  <div class="paper">
+    <svg class="nailong corner-peek" viewBox="0 0 200 200"><use href="#nailong-headphone"/></svg>
+    <p class="eyebrow">halaman 4 — lagu-lagu kita</p>
+    <h2 class="handwritten">Playlist Kenangan 🎶</h2>
+    <ul class="playlist">
+      <li class="track">
+        <span class="track-emoji">💿</span>
+        <div class="track-info">
+          <p class="track-title">Lagu pas jadian</p>
+          <audio controls src="assets/music/lagu1.mp3"></audio>
+        </div>
+      </li>
+      <li class="track">
+        <span class="track-emoji">💿</span>
+        <div class="track-info">
+          <p class="track-title">Lagu favorit di mobil</p>
+          <audio controls src="assets/music/lagu2.mp3"></audio>
+        </div>
+      </li>
+      <li class="track">
+        <span class="track-emoji">💿</span>
+        <div class="track-info">
+          <p class="track-title">Lagu buat kamu</p>
+          <audio controls src="assets/music/lagu3.mp3"></audio>
+        </div>
+      </li>
+    </ul>
+    <p class="hint-text">*taruh file mp3 di assets/music/ dengan nama lagu1.mp3, lagu2.mp3, dst</p>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 5 : ALASAN SAYANG ===================== -->
+<section class="page" data-page="5">
+  <div class="paper">
+    <svg class="nailong corner-peek" viewBox="0 0 200 200"><use href="#nailong-heart"/></svg>
+    <p class="eyebrow">halaman 5 — daftar rahasia</p>
+    <h2 class="handwritten">Alasan aku sayang kamu 💗</h2>
+    <ul class="reason-list">
+      <li><span class="reason-icon">🐉</span>Karena kamu tuh lucu tanpa sadar, kayak Nailong.</li>
+      <li><span class="reason-icon">☕</span>Karena kamu selalu ada pas aku lagi capek.</li>
+      <li><span class="reason-icon">🎧</span>Karena selera musik kita random tapi cocok.</li>
+      <li><span class="reason-icon">🍜</span>Karena makan bareng kamu paling enak sedunia.</li>
+      <li><span class="reason-icon">🤍</span>Karena kamu, ya kamu aja. Titik.</li>
+    </ul>
+    <div class="sticker washi-heart">makasih udah jadi kamu 🩷</div>
+  </div>
+</section>
+
+<!-- ===================== HALAMAN 6 : PENUTUP ===================== -->
+<section class="page" data-page="6">
+  <div class="paper paper-final">
+    <svg class="nailong nailong-final" viewBox="0 0 200 200"><use href="#nailong-cake"/></svg>
+    <p class="eyebrow">halaman terakhir — buat kamu</p>
+    <h2 class="handwritten">Selamat Ulang Tahun, Sayang! 🎂</h2>
+    <p class="body-text">
+      Semoga tahun ini penuh hal baik buatmu. Aku janji bakal terus temenin kamu,
+      ngerayain hal-hal kecil bareng, dan bikin lebih banyak kenangan lucu kayak Nailong
+      yang gemesnya kebangetan. Makasih udah lahir, makasih udah jadi kamu.
+    </p>
+    <button class="btn-open btn-confetti" id="btnConfetti">Klik buat kejutan 🎉</button>
+    <p class="signature">selalu sayang, selalu kamu 💌</p>
+  </div>
+</section>
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav class="page-nav" id="pageNav">
+  <button class="nav-arrow" id="prevBtn" aria-label="halaman sebelumnya">←</button>
+  <div class="dots" id="dots"></div>
+  <button class="nav-arrow" id="nextBtn" aria-label="halaman berikutnya">→</button>
+</nav>
+
+<canvas id="confettiCanvas"></canvas>
+
+<!-- ===================== SVG SPRITE: Nailong-style mascot (original doodle) ===================== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="nailong-body">
+      <ellipse cx="100" cy="120" rx="62" ry="55" fill="#FFF6FA" stroke="#4A2E44" stroke-width="4"/>
+      <circle cx="70" cy="65" r="16" fill="#FFF6FA" stroke="#4A2E44" stroke-width="4"/>
+      <circle cx="130" cy="65" r="16" fill="#FFF6FA" stroke="#4A2E44" stroke-width="4"/>
+      <ellipse cx="100" cy="105" rx="46" ry="42" fill="#FFFFFF" stroke="#4A2E44" stroke-width="4"/>
+      <circle cx="82" cy="100" r="6" fill="#4A2E44"/>
+      <circle cx="118" cy="100" r="6" fill="#4A2E44"/>
+      <ellipse cx="72" cy="112" rx="8" ry="5" fill="#FFC2D1" opacity="0.8"/>
+      <ellipse cx="128" cy="112" rx="8" ry="5" fill="#FFC2D1" opacity="0.8"/>
+      <path d="M88 118 Q100 128 112 118" stroke="#4A2E44" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M50 130 Q40 160 60 175" stroke="#4A2E44" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M150 130 Q160 160 140 175" stroke="#4A2E44" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="nailong-wave">
+      <use href="#nailong-body"/>
+      <path d="M150 100 Q170 85 165 60" stroke="#4A2E44" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <circle cx="165" cy="58" r="10" fill="#FFF6FA" stroke="#4A2E44" stroke-width="4"/>
+    </g>
+    <g id="nailong-camera">
+      <use href="#nailong-body"/>
+      <rect x="70" y="95" width="60" height="42" rx="8" fill="#FFD166" stroke="#4A2E44" stroke-width="4"/>
+      <circle cx="100" cy="116" r="13" fill="#FFF6FA" stroke="#4A2E44" stroke-width="3"/>
+    </g>
+    <g id="nailong-popcorn">
+      <use href="#nailong-body"/>
+      <path d="M80 175 L120 175 L112 140 L88 140 Z" fill="#FFB3D1" stroke="#4A2E44" stroke-width="4"/>
+      <circle cx="90" cy="140" r="6" fill="#FFF6FA" stroke="#4A2E44" stroke-width="2"/>
+      <circle cx="100" cy="135" r="6" fill="#FFF6FA" stroke="#4A2E44" stroke-width="2"/>
+      <circle cx="110" cy="140" r="6" fill="#FFF6FA" stroke="#4A2E44" stroke-width="2"/>
+    </g>
+    <g id="nailong-headphone">
+      <use href="#nailong-body"/>
+      <path d="M55 95 Q100 55 145 95" stroke="#4A2E44" stroke-width="5" fill="none"/>
+      <rect x="45" y="90" width="18" height="26" rx="8" fill="#BFE3FF" stroke="#4A2E44" stroke-width="3"/>
+      <rect x="137" y="90" width="18" height="26" rx="8" fill="#BFE3FF" stroke="#4A2E44" stroke-width="3"/>
+    </g>
+    <g id="nailong-heart">
+      <use href="#nailong-body"/>
+      <path d="M100 95 C90 80 65 85 65 105 C65 122 100 140 100 140 C100 140 135 122 135 105 C135 85 110 80 100 95Z" fill="#FF8FAE" stroke="#4A2E44" stroke-width="4"/>
+    </g>
+    <g id="nailong-cake">
+      <use href="#nailong-body"/>
+      <rect x="72" y="150" width="56" height="28" rx="4" fill="#FFD6E8" stroke="#4A2E44" stroke-width="4"/>
+      <rect x="72" y="150" width="56" height="10" fill="#FFF6FA" stroke="#4A2E44" stroke-width="3"/>
+      <line x1="100" y1="150" x2="100" y2="135" stroke="#4A2E44" stroke-width="3"/>
+      <path d="M100 135 Q104 128 100 122 Q96 128 100 135" fill="#FFD166"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
